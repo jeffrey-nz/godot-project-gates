@@ -1,0 +1,13 @@
+{
+  "scripts": {"dirs": ["res://"]},
+  "assets": {
+    "sources": ["res://tests/fixtures/sources"],
+    "needed": ["res://tests/fixtures/Mixed_Case.txt"],
+    "load_dirs": ["res://tests/fixtures/assets"]
+  },
+  "layers": {
+    "dirs": ["res://tests/layers"],
+    "groups": {"quick": ["config", "helpers"]},
+    "before_each": "res://tests/reset.gd"
+  }
+}

@@ -1,0 +1,7 @@
+# Godot 4 editor cache
+.godot/
+*.translation
+
+# Python
+__pycache__/
+*.pyc

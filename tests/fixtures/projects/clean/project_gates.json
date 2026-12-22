@@ -1,0 +1,14 @@
+{
+  "assets": {
+    "needed": ["res://assets/icon.svg"],
+    "lower_case_dirs": ["res://assets", "res://assets/flags"],
+    "extra": "res://tests/asset_rules.gd"
+  },
+  "layers": {
+    "groups": {"quick": ["unit"]},
+    "before_each": "res://tests/reset.gd"
+  },
+  "export": {
+    "same_files": [["Windows Desktop", "Linux"]]
+  }
+}

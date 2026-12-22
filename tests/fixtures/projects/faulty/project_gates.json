@@ -1,0 +1,7 @@
+{
+  "assets": {
+    "needed": ["res://assets/missing.svg"],
+    "lower_case_dirs": ["res://assets/art"],
+    "extra": "res://tests/asset_rules.gd"
+  }
+}
