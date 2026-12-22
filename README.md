@@ -273,7 +273,7 @@ the project root if the first is not there.
 | `assets.sources` | `["res://"]` | Folders whose `.gd`, `.tscn` and `.tres` files are scanned for `res://` paths. |
 | `assets.root_files` | `project.godot`, `export_presets.cfg` | Single files scanned as well. |
 | `assets.output_dirs` | `logs`, `Logs`, `builds` | Root folders that must carry a `.gdignore` if they exist. |
-| `assets.unity_dirs` | `Library`, `ProjectSettings`, `UserSettings`, `Packages`, `Temp`, `obj`, `Assets`, `Tools`, `Builds`, `Logs` | Root folders reported as leftovers. Set it to `[]` if your project was never a Unity project, or uses a capitalised `Assets/` on purpose. |
+| `assets.unity_dirs` | `Library`, `ProjectSettings`, `UserSettings`, `Packages`, `Temp`, `obj` | Root folders reported as leftovers. Set it to `[]` if your project was never a Unity project, or uses a capitalised `Assets/` on purpose. |
 | `assets.needed` | `[]` | Files that must exist with exactly this case. |
 | `assets.lower_case_dirs` | `[]` | Folders whose file names must be lower case. Not recursive. |
 | `assets.load_dirs` | `["res://assets"]` | Folders where every file must have an import and every import must load. |
@@ -312,9 +312,8 @@ and `check_export.py` exits 0, 1 or 2. The export check ends with `export-check:
 - **The compile check is Godot's own compiler.** Something Godot only warns about passes, unless
   your project settings turn that warning into an error. A script that is running cannot be
   reloaded, so the gate's own scripts are skipped.
-- **The asset check's defaults are opinionated.** A root folder named `Assets`, `Tools`, `Builds`
-  or `Logs` fails until you change `assets.unity_dirs`. A text match is all the path scan does, so
-  a quoted `res://` string in a comment is checked like any other.
+- **The path scan is a text match.** A quoted `res://` string in a comment is checked like any
+  other.
 - **A wrong-case reference inside an imported or binary resource is not seen.** Only `.gd`,
   `.tscn`, `.tres` and the root files are scanned.
 - **The script-error check is a text search and lives in the wrapper scripts.** `run_tests.gd`

@@ -28,7 +28,7 @@ extends RefCounted
 
 var sources: Array[String] = ["res://"]
 var root_files: Array[String] = ["res://project.godot", "res://export_presets.cfg"]
-var unity_dirs: Array[String] = ["Library", "ProjectSettings", "UserSettings", "Packages", "Temp", "obj", "Assets", "Tools", "Builds", "Logs"]
+var unity_dirs: Array[String] = ["Library", "ProjectSettings", "UserSettings", "Packages", "Temp", "obj"]
 var output_dirs: Array[String] = ["logs", "Logs", "builds"]
 var needed: Array[String] = []
 var lower_case_dirs: Array[String] = []
